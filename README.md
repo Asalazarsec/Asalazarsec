@@ -1,156 +1,121 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Asalazarsec/Asalazarsec/main/banner.png" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:3B1E54,55:8E4A78,100:E8B4C8&text=Alexandra%20Salazar&fontColor=FFFFFF&fontSize=46&fontAlignY=36&desc=Cybersecurity%20Specialist%20%C2%B7%20Blue%20Team%20%E2%86%92%20Purple%20Team&descSize=17&descAlignY=57" alt="Alexandra Salazar — Cybersecurity Specialist" width="100%"/>
 </p>
 
-<h1 align="center">
-<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">
-<span style="color:#00FFFF;">Hi, I'm Alexandra Salazar</span>
-</h1>
-
-<h3 align="center" style="color:#FF00FF;">
-Cybersecurity Student | Aspiring SOC Analyst | Blue Team
-</h3>
+<h3 align="center">I detect attacks. Now I'm learning to run them, so I can detect them better.</h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=4000&color=00FFFF&center=true&vCenter=true&width=700&lines=Cybersecurity+Student;SOC+Analyst+Enthusiast;Active+Directory+Security;Threat+Detection;Log+Analysis;Blue+Team+Mindset" />
+  <img src="https://img.shields.io/badge/Lima-Peru-8E4A78?style=flat-square" alt="Lima, Peru"/>
+  <img src="https://img.shields.io/badge/SecurityWise-Cybersecurity_Specialist-3B1E54?style=flat-square" alt="SecurityWise"/>
+  <img src="https://img.shields.io/badge/Heading_to-Pentesting_%2F_Purple_Team-B5838D?style=flat-square" alt="Heading to: Pentesting / Purple Team"/>
 </p>
 
----
+<p align="center"><a href="README.es.md">Español</a> · <b>English</b></p>
 
-# <span style="color:#00FF00;"> About Me</span>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3B1E54,100:E8B4C8&height=3" width="100%"/>
 
-<img align="right" height="240" src="https://media.giphy.com/media/QTfX9Ejfra3ZmNxh6B/giphy.gif">
+## About me
 
-Cybersecurity student focused on **defensive security and SOC operations**.  
-Passionate about **threat detection, log analysis, and Active Directory security**, 
-with hands-on experience in **labs, CTF challenges, and network simulations**.
+Cybersecurity Specialist at **SecurityWise**. My background is Blue Team: monitoring and detection with Wazuh, Bitdefender GravityZone and Zabbix, vulnerability management by matching asset inventory against CVEs, and infrastructure automation with Ansible/AWX.
+Now I'm taking that foundation to the offensive side: **Pentesting and Purple Team**, starting with Active Directory.
 
-I enjoy analyzing security events, identifying suspicious activity, and strengthening 
-defensive strategies in enterprise environments. My goal is to work in a **Security 
-Operations Center (SOC)**, contributing to **incident detection, response, and continuous monitoring**.
+## What I'm working on
 
-I am always **eager to learn new technologies and security tools**, and I actively seek 
-opportunities to **improve my skills through practical experience, collaborative projects, and real-world scenarios**.  
-I aim to become a **proficient SOC Analyst**, capable of protecting systems, networks, 
-and users from evolving cyber threats.
-- 💠 Blue Team Mindset  
-- 💠 Network Security & CCNA Knowledge  
-- 💠 Active Directory Security  
-- 💠 Python & Bash Automation  
-- 💠 Incident Response Basics  
-- 💠 Hands-on Labs & CTF  
+- **Purple Team lab** — vulnerable AD → attack → detection in Wazuh → report with CVE, CVSS and MITRE ATT&CK mapping.
+- **Advent of Cyber 2026** — TryHackMe.
+- **Next step** — eJPT, then PNPT or OSCP.
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3B1E54,100:E8B4C8&height=3" width="100%"/>
 
-# <span style="color:#00FF00;"> Cybersecurity Interests</span>
+## Stack
 
-✨ Security Operations Center (SOC)  
-✨ Blue Team Operations  
-✨ Threat Detection  
-✨ Incident Response  
-✨ Log Analysis  
-✨ Network Security  
-✨ Active Directory Security  
-✨ Security Monitoring  
+**Detection & monitoring**
 
----
+<p>
+  <img src="https://img.shields.io/badge/Wazuh-3B1E54?style=for-the-badge" alt="Wazuh"/>
+  <img src="https://img.shields.io/badge/Bitdefender_GravityZone-3B1E54?style=for-the-badge&logo=bitdefender&logoColor=white" alt="Bitdefender GravityZone"/>
+  <img src="https://img.shields.io/badge/Zabbix-3B1E54?style=for-the-badge" alt="Zabbix"/>
+  <img src="https://img.shields.io/badge/GLPI-3B1E54?style=for-the-badge" alt="GLPI"/>
+  <img src="https://img.shields.io/badge/OCS_Inventory-3B1E54?style=for-the-badge" alt="OCS Inventory"/>
+  <img src="https://img.shields.io/badge/MITRE_ATT%26CK-3B1E54?style=for-the-badge" alt="MITRE ATT&CK"/>
+  <img src="https://img.shields.io/badge/LetsDefend-3B1E54?style=for-the-badge" alt="LetsDefend"/>
+</p>
+<sub>Monitoring with Wazuh (Docker), GravityZone and Zabbix · asset inventory and ISMS with GLPI + OCS Inventory · scanner that matches inventory against CVEs · detections mapped to MITRE ATT&CK · SOC practice on LetsDefend</sub>
 
-# <span style="color:#00FF00;"> Technical Skills</span>
+**Offensive**
 
-### 🌐 Networking
-- CCNA Fundamentals
-- IPv4 Addressing & Subnetting
-- VLANs
-- Routing & Switching
-- DHCP / DNS
-- Packet Analysis
+<p>
+  <img src="https://img.shields.io/badge/Active_Directory_(lab)-6D2E46?style=for-the-badge" alt="Active Directory (lab)"/>
+  <img src="https://img.shields.io/badge/TryHackMe-6D2E46?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"/>
+  <img src="https://img.shields.io/badge/Hack_The_Box-6D2E46?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Hack The Box"/>
+  <img src="https://img.shields.io/badge/CVSS-6D2E46?style=for-the-badge" alt="CVSS"/>
+  <!-- Add the tools you use in your lab here (one badge each), same color 6D2E46 -->
+</p>
+<sub>Purple Team lab on AD · practice on TryHackMe and Hack The Box · reports with CVE, CVSS and MITRE ATT&CK</sub>
 
-### 🖥️ Systems
-- Windows Server
-- Active Directory
-- Group Policies (GPO)
-- Linux Administration
-- Kali Linux
-- Red Hat Enterprise Linux
+**Automation**
 
-### 🔐 Cybersecurity
-- Log Analysis
-- Threat Detection
-- Email Header Analysis
-- OSINT Investigation
-- Security Hardening
-- Incident Response Basics
+<p>
+  <img src="https://img.shields.io/badge/Ansible-5B3E8A?style=for-the-badge&logo=ansible&logoColor=white" alt="Ansible"/>
+  <img src="https://img.shields.io/badge/AWX-5B3E8A?style=for-the-badge" alt="AWX"/>
+  <img src="https://img.shields.io/badge/K3s-5B3E8A?style=for-the-badge&logo=k3s&logoColor=white" alt="K3s"/>
+  <img src="https://img.shields.io/badge/Docker-5B3E8A?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/WinRM-5B3E8A?style=for-the-badge" alt="WinRM"/>
+  <img src="https://img.shields.io/badge/Bash-5B3E8A?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
+  <img src="https://img.shields.io/badge/Linux_Mint-5B3E8A?style=for-the-badge&logo=linuxmint&logoColor=white" alt="Linux Mint"/>
+  <img src="https://img.shields.io/badge/Windows_11-5B3E8A?style=for-the-badge" alt="Windows 11"/>
+</p>
+<sub>Ansible/AWX on K3s · Windows management over WinRM · Linux Mint and Windows 11 provisioning (AD join, EDR and agents)</sub>
 
-### 💻 Programming
-- Python
-- Bash
-- C#
-- HTML & CSS
-- JavaScript Basics
+**Identity & access**
 
----
+<p>
+  <img src="https://img.shields.io/badge/Active_Directory-8E4A78?style=for-the-badge" alt="Active Directory"/>
+  <img src="https://img.shields.io/badge/JumpServer_%28PAM%29-8E4A78?style=for-the-badge" alt="JumpServer (PAM)"/>
+</p>
+<sub>PAM with JumpServer integrated with Active Directory · domain join of endpoints</sub>
 
+**Cloud**
 
+<p>
+  <img src="https://img.shields.io/badge/Microsoft_365-9C5A6E?style=for-the-badge" alt="Microsoft 365"/>
+  <img src="https://img.shields.io/badge/Microsoft_Secure_Score-9C5A6E?style=for-the-badge" alt="Microsoft Secure Score"/>
+</p>
+<sub>Microsoft 365 hardening driven by Microsoft Secure Score</sub>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3B1E54,100:E8B4C8&height=3" width="100%"/>
 
-# Cybersecurity Practice
+## Featured repos
 
-<p align="left">
-  <img src="https://i.gifer.com/6vIk.gif" align="right" height="240" style="margin-left:20px; margin-bottom:10px;">
+| Repository | What it solves |
+|---|---|
+| [**purple-team-lab**](https://github.com/YOUR_USERNAME/purple-team-lab) | End-to-end vulnerable AD: I run the attack, detect it in Wazuh and document it with CVE, CVSS and MITRE ATT&CK. |
+| [**wazuh-detection-rules**](https://github.com/YOUR_USERNAME/wazuh-detection-rules) | Wazuh detection rules, each mapped to its MITRE ATT&CK technique and validated against attacks from the lab. |
+| [**inventory-to-cve-report**](https://github.com/YOUR_USERNAME/inventory-to-cve-report) | Matches software inventory (OCS Inventory / GLPI) against CVEs and prioritizes by CVSS what to patch first. |
+| [**ansible-hardening**](https://github.com/YOUR_USERNAME/ansible-hardening) | Ansible/AWX playbooks for repeatable, auditable hardening on Linux and Windows (WinRM). |
+| [**endpoint-provisioning**](https://github.com/YOUR_USERNAME/endpoint-provisioning) | Provisions Linux Mint and Windows 11 ready to operate: AD join, EDR and agents in a single step. |
+| [**writeups**](https://github.com/YOUR_USERNAME/writeups) | TryHackMe and Hack The Box writeups (retired machines only) with the offensive view and how it would be detected. |
+
+> 🔒 All content is anonymized; I use gitleaks to prevent secret leaks.
+
+## Certifications
+
+| Certification | Issuer | Status |
+|---|---|---|
+| Advent of Cyber 2026 | TryHackMe | In progress |
+| eJPT | INE Security | Next |
+| PNPT / OSCP | TCM Security / OffSec | Planned |
+<!-- When you earn one: change the status to "Earned (Month Year)" and link the verifiable credential. -->
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3B1E54,100:E8B4C8&height=3" width="100%"/>
+
+## Contact
+
+<p>
+  <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-3B1E54?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="YOUR_TRYHACKME_URL"><img src="https://img.shields.io/badge/TryHackMe-6D2E46?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"/></a>
+  <a href="YOUR_HACKTHEBOX_URL"><img src="https://img.shields.io/badge/Hack_The_Box-5B3E8A?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Hack The Box"/></a>
+  <a href="mailto:YOUR_PROFESSIONAL_EMAIL"><img src="https://img.shields.io/badge/Email-8E4A78?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-Cybersecurity student focused on **defensive security and SOC operations**.  
-Passionate about **threat detection, log analysis, and Active Directory security**.
-
-- Capture The Flag (CTF)  
-- Hack The Box  
-- Security Labs  
-- Network Simulations  
-- Vulnerability Practice  
-
-<br clear="right"/>
-
-
-# <span style="color:#00FF00;"> Tools & Technologies</span>
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,linux,bash,cs,html,css,js,git,github,nginx,windows,powershell,redhat,ubuntu,kali,vscode,visualstudio" />
-</p>
-
----
-
-
-# <span style="color:#00FF00;"> Career Goals</span>
-
-🌸 Become SOC Analyst  
-🌸 Work in Blue Team environments  
-🌸 Develop security tools in Python  
-🌸 Improve threat detection skills  
-🌸 Gain hands-on cybersecurity experience  
-
----
-
-# <span style="color:#00FF00;"> Connect With Me</span>
-
-<p align="center">
-  <!-- LinkedIn -->
-  <a href="https://www.linkedin.com/in/maria-alexandra-salazar-estrada-7b4bbb3b3/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" style="margin-right:10px;"/>
-  </a>
-
-  <!-- Facebook (icono externo) -->
-  <a href="https://www.facebook.com/profile.php?id=61577595125329" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg" alt="Facebook" height="24" style="margin-right:10px;"/>
-  </a>
-
-  <!-- Gmail -->
-  <a href="mailto:alexhansalzar.est80@gmail.com" target="_blank">
-    <img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" />
-  </a>
-</p>
-
-<p align="center">
-<span style="color:#00FFFF;">Cybersecurity</span> • 
-<span style="color:#FF00FF;">Blue Team</span> • 
-<span style="color:#00FF00;">Always Learning</span>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:E8B4C8,45:8E4A78,100:3B1E54" width="100%"/>
