@@ -6,7 +6,6 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Lima-Peru-8E4A78?style=flat-square" alt="Lima, Peru"/>
-  <img src="https://img.shields.io/badge/SecurityWise-Cybersecurity_Specialist-3B1E54?style=flat-square" alt="SecurityWise"/>
   <img src="https://img.shields.io/badge/Heading_to-Pentesting_%2F_Purple_Team-B5838D?style=flat-square" alt="Heading to: Pentesting / Purple Team"/>
 </p>
 
@@ -16,7 +15,7 @@
 
 ## About me
 
-Cybersecurity Specialist at **SecurityWise**. My background is Blue Team: monitoring and detection with Wazuh, Bitdefender GravityZone and Zabbix, vulnerability management by matching asset inventory against CVEs, and infrastructure automation with Ansible/AWX.
+Cybersecurity Specialist. My background is Blue Team, built in corporate environments and my own lab: monitoring and detection with Wazuh, Bitdefender GravityZone and Zabbix, vulnerability management by matching asset inventory against CVEs, and infrastructure automation with Ansible/AWX.
 Now I'm taking that foundation to the offensive side: **Pentesting and Purple Team**, starting with Active Directory.
 
 ## What I'm working on
@@ -87,14 +86,15 @@ Now I'm taking that foundation to the offensive side: **Pentesting and Purple Te
 
 ## Featured repos
 
-| Repository | What it solves |
-|---|---|
-| [**purple-team-lab**](https://github.com/YOUR_USERNAME/purple-team-lab) | End-to-end vulnerable AD: I run the attack, detect it in Wazuh and document it with CVE, CVSS and MITRE ATT&CK. |
-| [**wazuh-detection-rules**](https://github.com/YOUR_USERNAME/wazuh-detection-rules) | Wazuh detection rules, each mapped to its MITRE ATT&CK technique and validated against attacks from the lab. |
-| [**inventory-to-cve-report**](https://github.com/YOUR_USERNAME/inventory-to-cve-report) | Matches software inventory (OCS Inventory / GLPI) against CVEs and prioritizes by CVSS what to patch first. |
-| [**ansible-hardening**](https://github.com/YOUR_USERNAME/ansible-hardening) | Ansible/AWX playbooks for repeatable, auditable hardening on Linux and Windows (WinRM). |
-| [**endpoint-provisioning**](https://github.com/YOUR_USERNAME/endpoint-provisioning) | Provisions Linux Mint and Windows 11 ready to operate: AD join, EDR and agents in a single step. |
-| [**writeups**](https://github.com/YOUR_USERNAME/writeups) | TryHackMe and Hack The Box writeups (retired machines only) with the offensive view and how it would be detected. |
+| Repository | What it solves | Status |
+|---|---|---|
+| **purple-team-lab** | End-to-end vulnerable AD: I run the attack, detect it in Wazuh and document it with CVE, CVSS and MITRE ATT&CK. | 🚧 In progress |
+| **wazuh-detection-rules** | Wazuh detection rules, each mapped to its MITRE ATT&CK technique and validated against attacks from the lab. | Coming soon |
+| **inventory-to-cve-report** | Matches software inventory (OCS Inventory / GLPI) against CVEs and prioritizes by CVSS what to patch first. | Coming soon |
+| **ansible-hardening** | Ansible/AWX playbooks for repeatable, auditable hardening on Linux and Windows (WinRM). | Coming soon |
+| **endpoint-provisioning** | Provisions Linux Mint and Windows 11 ready to operate: AD join, EDR and agents in a single step. | Coming soon |
+| **writeups** | TryHackMe and Hack The Box writeups (retired machines only) with the offensive view and how it would be detected. | 🚧 In progress |
+<!-- When a repo goes public, turn its name into a link: [**name**](https://github.com/Asalazarsec/name) -->
 
 > 🔒 All content is anonymized; I use gitleaks to prevent secret leaks.
 
@@ -112,10 +112,8 @@ Now I'm taking that foundation to the offensive side: **Pentesting and Purple Te
 ## Contact
 
 <p>
-  <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-3B1E54?style=for-the-badge" alt="LinkedIn"/></a>
-  <a href="YOUR_TRYHACKME_URL"><img src="https://img.shields.io/badge/TryHackMe-6D2E46?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"/></a>
-  <a href="YOUR_HACKTHEBOX_URL"><img src="https://img.shields.io/badge/Hack_The_Box-5B3E8A?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Hack The Box"/></a>
-  <a href="mailto:YOUR_PROFESSIONAL_EMAIL"><img src="https://img.shields.io/badge/Email-8E4A78?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/maria-alexandra-salazar-estrada-7b4bbb3b3/"><img src="https://img.shields.io/badge/LinkedIn-3B1E54?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="mailto:alexaestrad.9@gmail.com"><img src="https://img.shields.io/badge/Email-8E4A78?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:E8B4C8,45:8E4A78,100:3B1E54" width="100%"/>
