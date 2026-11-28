@@ -6,7 +6,6 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Lima-Per%C3%BA-8E4A78?style=flat-square" alt="Lima, Perú"/>
-  <img src="https://img.shields.io/badge/SecurityWise-Especialista_en_Ciberseguridad-3B1E54?style=flat-square" alt="SecurityWise"/>
   <img src="https://img.shields.io/badge/Rumbo-Pentesting_%2F_Purple_Team-B5838D?style=flat-square" alt="Rumbo: Pentesting / Purple Team"/>
 </p>
 
@@ -16,7 +15,7 @@
 
 ## Sobre mí
 
-Especialista en Ciberseguridad en **SecurityWise**. Vengo de Blue Team: monitoreo y detección con Wazuh, Bitdefender GravityZone y Zabbix, gestión de vulnerabilidades cruzando inventario con CVEs y automatización de infraestructura con Ansible/AWX.
+Especialista en Ciberseguridad. Vengo de Blue Team, con experiencia en entornos corporativos y en mi propio laboratorio: monitoreo y detección con Wazuh, Bitdefender GravityZone y Zabbix, gestión de vulnerabilidades cruzando inventario con CVEs y automatización de infraestructura con Ansible/AWX.
 Hoy llevo esa base al lado ofensivo: **Pentesting y Purple Team**, empezando por Active Directory.
 
 ## En qué trabajo ahora
@@ -87,14 +86,15 @@ Hoy llevo esa base al lado ofensivo: **Pentesting y Purple Team**, empezando por
 
 ## Repos destacados
 
-| Repositorio | Qué resuelve |
-|---|---|
-| [**purple-team-lab**](https://github.com/Asalazarsec/purple-team-lab) | AD vulnerable de punta a punta: ejecuto el ataque, lo detecto en Wazuh y lo documento con CVE, CVSS y MITRE ATT&CK. |
-| [**wazuh-detection-rules**](https://github.com/Asalazarsec/wazuh-detection-rules) | Reglas de detección para Wazuh, cada una mapeada a su técnica MITRE ATT&CK y validada contra ataques del laboratorio. |
-| [**inventory-to-cve-report**](https://github.com/Asalazarsec/inventory-to-cve-report) | Cruza el inventario de software (OCS Inventory / GLPI) con CVEs y prioriza por CVSS qué parchear primero. |
-| [**ansible-hardening**](https://github.com/Asalazarsec/ansible-hardening) | Playbooks de Ansible/AWX para aplicar hardening repetible y auditable en Linux y Windows (WinRM). |
-| [**endpoint-provisioning**](https://github.com/Asalazarsec/endpoint-provisioning) | Aprovisiona Linux Mint y Windows 11 listos para operar: unión a AD, EDR y agentes en un solo paso. |
-| [**writeups**](https://github.com/Asalazarsec/writeups) | Writeups de TryHackMe y Hack The Box (solo máquinas retiradas) con la vista ofensiva y cómo se detectaría. |
+| Repositorio | Qué resuelve | Estado |
+|---|---|---|
+| **purple-team-lab** | AD vulnerable de punta a punta: ejecuto el ataque, lo detecto en Wazuh y lo documento con CVE, CVSS y MITRE ATT&CK. | 🚧 En construcción |
+| **wazuh-detection-rules** | Reglas de detección para Wazuh, cada una mapeada a su técnica MITRE ATT&CK y validada contra ataques del laboratorio. | Próximamente |
+| **inventory-to-cve-report** | Cruza el inventario de software (OCS Inventory / GLPI) con CVEs y prioriza por CVSS qué parchear primero. | Próximamente |
+| **ansible-hardening** | Playbooks de Ansible/AWX para aplicar hardening repetible y auditable en Linux y Windows (WinRM). | Próximamente |
+| **endpoint-provisioning** | Aprovisiona Linux Mint y Windows 11 listos para operar: unión a AD, EDR y agentes en un solo paso. | Próximamente |
+| **writeups** | Writeups de TryHackMe y Hack The Box (solo máquinas retiradas) con la vista ofensiva y cómo se detectaría. | 🚧 En construcción |
+<!-- Cuando un repo sea público, convierte su nombre en enlace: [**nombre**](https://github.com/Asalazarsec/nombre) -->
 
 > 🔒 Todo el contenido está anonimizado; uso gitleaks para evitar filtración de secretos.
 
